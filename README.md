@@ -30,8 +30,10 @@ Sou estudante do Técnico em Desenvolvimento de Sistemas no Senac São Leopoldo.
 ![SQL](https://img.shields.io/badge/SQL-334155?style=for-the-badge)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-181717?style=for-the-badge&logo=HTML&logoColor=white)
 
-![Skill icons](https://skillicons.dev/icons?i=js,ts,mysql,git,github,vscode)
+
+![Skill icons](https://skillicons.dev/icons?i=html,js,ts,mysql,git,github,vscode)
 
 ## Projetos em destaque
 
