@@ -6,7 +6,7 @@
 
 **Estudante de Desenvolvimento de Sistemas**
 
-[![Texto animado](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=3178C6&center=true&vCenter=true&width=500&lines=Software+Development+Student;JavaScript+%7C+TypeScript;MySQL+%7C+Git+%7C+HTML)](https://git.io/typing-svg)
+[![Texto animado](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=3178C6&center=true&vCenter=true&width=500&lines=Software+Development+Student;HTML+%7C+JavaScript+%7C+TypeScript;MySQL+%7C+Git)](https://git.io/typing-svg)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/jo%C3%A3o-pedro-soares-840860410/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:joaopedrosoares.sl@hotmail.com)
